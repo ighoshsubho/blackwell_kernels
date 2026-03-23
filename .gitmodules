@@ -1,0 +1,6 @@
+[submodule "third_party/cutlass"]
+	path = third_party/cutlass
+	url = https://github.com/NVIDIA/cutlass
+[submodule "third_party/quack"]
+	path = third_party/quack
+	url = https://github.com/Dao-AILab/quack
